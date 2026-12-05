@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Renovation inquiry demo | Uketori</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font: 1rem/1.55 system-ui, sans-serif;
+        color: #21322e;
+        background: #f3f6f3;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: clamp(1rem, 5vw, 3.5rem); }
+      main {
+        max-width: 36rem;
+        margin-inline: auto;
+        padding: clamp(1.25rem, 5vw, 2.75rem);
+        border: 1px solid #cbd6d0;
+        border-radius: 1.25rem;
+        background: #fff;
+      }
+      h1 { margin: 0; line-height: 1.15; font-size: clamp(1.8rem, 5vw, 2.5rem); }
+      p { margin: .65rem 0 1.5rem; }
+      label { display: block; margin-bottom: .95rem; font-weight: 600; }
+      input, select, textarea {
+        display: block;
+        width: 100%;
+        margin-top: .3rem;
+        padding: .65rem .75rem;
+        border: 1px solid #728580;
+        border-radius: .45rem;
+        font: inherit;
+        background: #fff;
+        color: inherit;
+      }
+      textarea { resize: vertical; min-height: 6rem; }
+      button {
+        padding: .65rem 1rem;
+        border: 0;
+        border-radius: .45rem;
+        color: #fff;
+        background: #176250;
+        font: inherit;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      :focus-visible { outline: 3px solid #176250; outline-offset: 3px; }
+      pre { overflow: auto; padding: .75rem; border-radius: .45rem; background: #eef3f0; }
+      [hidden] { display: none; }
+    </style>
+    <script type="module" src="./form-preview.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1 id="title">Renovation inquiry demo</h1>
+      <p>Try this fictional form with sample details. The submission preview stays in this browser.</p>
+      <form id="inquiry" hidden>
+        <div id="fields"></div>
+        <button type="submit">Preview submission</button>
+      </form>
+      <p id="status" role="status"></p>
+      <pre id="submission" aria-label="Simulated submission JSON" hidden></pre>
+    </main>
+  </body>
+</html>

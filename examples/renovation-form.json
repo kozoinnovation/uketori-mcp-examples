@@ -1,0 +1,53 @@
+{
+  "config": {
+    "title": "Northline Renovation Studio",
+    "success_message": "Thanks for telling us about your project.",
+    "fields_config": [
+      {
+        "id": "name",
+        "type": "text",
+        "label": "Full name",
+        "required": true,
+        "order": 1
+      },
+      {
+        "id": "email",
+        "type": "email",
+        "label": "Email",
+        "required": true,
+        "order": 2
+      },
+      {
+        "id": "project_type",
+        "type": "select",
+        "label": "Project type",
+        "required": true,
+        "order": 3,
+        "options": [
+          { "label": "Kitchen renovation", "value": "kitchen" },
+          { "label": "Bathroom renovation", "value": "bathroom" },
+          { "label": "Other", "value": "other" }
+        ]
+      },
+      {
+        "id": "other_project",
+        "type": "text",
+        "label": "What are you renovating?",
+        "required": true,
+        "order": 4,
+        "condition": {
+          "field_id": "project_type",
+          "operator": "equals",
+          "value": "other"
+        }
+      },
+      {
+        "id": "project_details",
+        "type": "textarea",
+        "label": "Project details",
+        "required": true,
+        "order": 5
+      }
+    ]
+  }
+}
